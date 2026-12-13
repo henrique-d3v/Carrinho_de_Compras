@@ -72,8 +72,6 @@ classDiagram
     IDesconto <|.. CarrinhoPremium
 ```
 
-O diagrama mostra os atributos e métodos principais.
-
 ## Conceitos de POO aplicados
 
 - **Interfaces:** `IOperacoesCarrinho` e `IDesconto` têm métodos virtuais puros e dizem o que as classes devem fazer.
