@@ -1,0 +1,78 @@
+# depslib dependency file v1.0
+1797189411 source:c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\carrinho.cpp
+	"Carrinho.h"
+	<cmath>
+	<iostream>
+	<stdexcept>
+	"Util.h"
+
+1797192533 c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\carrinho.h
+	<string>
+	<vector>
+	"IOperacoesCarrinho.h"
+
+1797189411 c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\ioperacoescarrinho.h
+	<string>
+
+1797189411 c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\util.h
+	<string>
+
+1797189412 source:c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\carrinhocomum.cpp
+	"CarrinhoComum.h"
+	<iostream>
+	<stdexcept>
+
+1797189412 c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\carrinhocomum.h
+	<string>
+	"Carrinho.h"
+
+1797189411 source:c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\carrinhopremium.cpp
+	"CarrinhoPremium.h"
+	<cmath>
+	<iostream>
+	<stdexcept>
+	"Util.h"
+
+1797189412 c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\carrinhopremium.h
+	<string>
+	"Carrinho.h"
+	"IDesconto.h"
+
+1797189412 c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\idesconto.h
+
+1797189412 source:c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\entrada.cpp
+	"Entrada.h"
+	<cctype>
+	<iostream>
+	<sstream>
+	"Util.h"
+
+1797189411 c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\entrada.h
+	<string>
+	<vector>
+	"Carrinho.h"
+
+1797189412 source:c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\main.cpp
+	"Sistema.h"
+
+1797189412 c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\sistema.h
+	<memory>
+	<string>
+	<vector>
+	"Carrinho.h"
+	"Entrada.h"
+
+1797189411 source:c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\util.cpp
+	"Util.h"
+	<cctype>
+	<cmath>
+	<cstdio>
+
+1797192666 source:c:\users\henri\onedrive\햞ea de trabalho\c - code blocks\projetos\carrinho_de_compras\sistema.cpp
+	"Sistema.h"
+	<iostream>
+	"CarrinhoComum.h"
+	"CarrinhoPremium.h"
+	"IDesconto.h"
+	"Util.h"
+
